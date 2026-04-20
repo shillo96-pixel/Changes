@@ -1,0 +1,30 @@
+Path,Type,Category,Size_Bytes,Modified_Date,Location_Type,Notes
+C:\Users\user\.claude,Directory,Configuration,-,2026-04-17,Global,Main Claude configuration directory
+C:\Users\user\.claude\agents,Directory,Agents,-,2026-04-17,Global,Agent definitions and configurations
+C:\Users\user\.claude\get-shit-done,Directory,GSD System,-,2026-04-17,Global,Get Shit Done workflow system (CRITICAL)
+C:\Users\user\.claude\plugins,Directory,Plugins,-,2026-04-17,Global,Plugin ecosystem (40+ plugins)
+C:\Users\user\.claude\plugins\marketplaces,Directory,Plugins,-,2026-04-17,Global,Official plugin marketplace
+C:\Users\user\.claude\skills,Directory,Skills,-,2026-04-17,Global,Custom skills library
+C:\Users\user\.claude\projects,Directory,Projects,-,2026-04-17,Global,Project configuration tracking
+C:\Users\user\.claude\plans,Directory,Planning,-,2026-04-17,Global,Planning artifacts and execution
+C:\Users\user\.claude\hooks,Directory,Commands & Hooks,-,2026-04-17,Global,Automation hooks and triggers
+C:\Users\user\.claude\memory,Directory,Memory,-,2026-04-17,Global,Persistent context and memory
+C:\Users\user\.claude\backups,Directory,Backups,-,2026-04-17,Global,Backup files and archives
+C:\Users\user\.claude\cache,Directory,Cache,-,2026-04-17,Global,Temporary cache files
+C:\Users\user\.cache\claude,Directory,Cache,-,2026-04-17,System,System cache directory
+C:\Users\user\.vscode\extensions\anthropic.claude-code-2.1.107-win32-x64,Directory,Configuration,-,2026-04-17,System,VSCode extension
+C:\Users\user\.local\share\claude,Directory,Configuration,-,2026-04-17,System,Local Claude data
+C:\Users\user\.local\state\claude,Directory,Configuration,-,2026-04-17,System,Local state management
+C:\Users\user\AppData\Local\claude-cli-nodejs,Directory,Configuration,-,2026-04-17,System,Claude CLI installation
+C:\Users\user\AppData\Roaming\Claude,Directory,Configuration,-,2026-04-17,System,Roaming configuration
+C:\Users\user\AppData\Local\Packages\Claude_pzs8sxrjxfjjc,Directory,Configuration,-,2026-04-17,System,App package data
+C:\Program Files\WindowsApps\Claude_1.2278.0.0_x64__pzs8sxrjxfjjc,Directory,Configuration,-,2026-04-17,System,System installation (read-only)
+C:\Users\user\dev\system15-ui\.claude,Directory,Configuration,-,2026-04-17,Project,System15 project configuration
+C:\Users\user\שלנו\מערכת מסחר מלאה\.claude,Directory,Configuration,-,2026-04-17,Project,Trading system configuration
+C:\Users\user\שלנו\מערכת מסחר מלאה\system15-claude-v2\.claude,Directory,Configuration,-,2026-04-17,Project,Trading system version 2
+C:\Users\user\שלנו\מערכת מסחר מלאה\תכנונים וקבצים\trading-claude-setup\trading-claude\.claude,Directory,Configuration,-,2026-04-17,Project,Custom trading setup
+C:\Users\user\.planning,Directory,Planning,-,2026-04-17,Global,Current milestone planning (Phase 1)
+C:\Users\user\.planning\PROJECT.md,File,Documentation,-,2026-04-17,Planning,Milestone v1.0 project definition
+C:\Users\user\.planning\REQUIREMENTS.md,File,Documentation,-,2026-04-17,Planning,Phase requirements (16 total)
+C:\Users\user\.planning\ROADMAP.md,File,Documentation,-,2026-04-17,Planning,Phase execution roadmap (4 phases)
+C:\Users\user\.planning\STATE.md,File,Configuration,-,2026-04-17,Planning,Project state tracking
